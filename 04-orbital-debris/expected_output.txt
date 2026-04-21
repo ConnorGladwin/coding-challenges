@@ -1,0 +1,2 @@
+Part 1: 12
+Part 2: N/A for sample input (only 12 robots in an 11x7 grid; use the full 101x103 input)
