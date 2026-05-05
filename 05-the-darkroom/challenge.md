@@ -51,13 +51,16 @@ For the example above: **17**.
 
 ## Part 2
 
-Apply **all folds**. The remaining dots form 8 capital letters.
+Apply **all folds**. The remaining dots form a readable pattern.
 Print the resulting grid (use `#` for a dot, `.` for empty).
-**What are the 8 letters?**
+
+On a real puzzle input the final image is typically a short message in
+block-letter capitals; on the small example it is a simple shape.
 
 ## Notes
 
 - When folding along `y=K`: any dot at (x, y) where y > K maps to (x, 2K - y).
 - When folding along `x=K`: any dot at (x, y) where x > K maps to (2K - x, y).
 - The fold line itself is discarded.
-- After all folds the image is typically 39 wide × 6 tall and spells out a code.
+- The fold lines are always strictly inside the current paper dimensions.
+- A real puzzle ends up roughly 39 wide × 6 tall and spells out a code in block letters.

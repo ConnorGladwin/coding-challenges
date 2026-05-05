@@ -24,6 +24,9 @@ K)L
 
 `A)B` means A feeds B (B orbits A in the original problem, but here: A → B).
 
+The example above (without `YOU` and `SAN`) is used for Part 1.
+Part 2 uses an **extended example** that adds `YOU` and `SAN`; see below.
+
 ## Part 1
 
 Count the total number of **direct and indirect connections**.
@@ -34,7 +37,7 @@ An indirect connection: A feeds … feeds B (depth 2+).
 For the example: `COM` indirectly powers `D` (via B, C) — that is one indirect connection,
 but also counts B and C as separate connections. Sum all depths from root `COM`.
 
-Total = **42**.
+For the original 11-edge example the total is **42**.
 
 ## Part 2
 
@@ -61,6 +64,9 @@ I)SAN
 ```
 
 `YOU` is at K, `SAN` is at I. The path K→J→E→D→I is 4 transfers. Answer = **4**.
+
+Note: the actual input for this challenge in `input.txt` is its own graph
+(different from the example). Apply both parts to that graph.
 
 ## Notes
 

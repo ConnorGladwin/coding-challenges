@@ -8,7 +8,7 @@ a manifest of instructions.
 
 The input has two sections separated by a blank line.
 
-**Section 1** — the initial stacks (drawn sideways, bottom of stack on the left):
+**Section 1** — the initial stacks (drawn vertically; top of each stack is at the top of the diagram, bottom at the bottom, column numbers on the final line):
 
 ```
     [D]    

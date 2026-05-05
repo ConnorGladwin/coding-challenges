@@ -5,10 +5,10 @@ straight line at constant velocity. You need to predict collisions and clear pat
 
 ## Input format
 
-Each line describes one debris object:
+Each line describes one debris object in the format `p=x,y v=vx,vy`:
 
 ```
-p=<x,y>, v=<vx,vy>
+p=0,4 v=3,-3
 ```
 
 Position and velocity are integers (velocities can be negative).

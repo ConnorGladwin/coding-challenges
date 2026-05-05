@@ -1,2 +1,2 @@
-Part 1: 15
-Part 2: 1134
+Part 1: 39
+Part 2: 6864
